@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tfenv/
+.venv/
+*.h5
